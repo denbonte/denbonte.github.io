@@ -1,3 +1,25 @@
+// Keep the visible address obfuscated; assemble it only when copying.
+document.querySelectorAll('[data-copy-email]').forEach(function(button) {
+  const status = document.getElementById(button.getAttribute('aria-describedby'));
+  let resetStatus;
+
+  button.addEventListener('click', async function() {
+    clearTimeout(resetStatus);
+    status.textContent = '';
+    const address = button.dataset.emailUser + '@' + button.dataset.emailDomain;
+
+    try {
+      await navigator.clipboard.writeText(address);
+      status.textContent = 'Copied';
+      resetStatus = setTimeout(function() {
+        status.textContent = '';
+      }, 2500);
+    } catch (error) {
+      status.textContent = 'Could not copy. Replace [at] with @ to email me.';
+    }
+  });
+});
+
 $(function() {
   const d = new Date();
   const hours = d.getHours();
@@ -72,6 +94,4 @@ $(function() {
   sr.reveal('.background');
   sr.reveal('.skills');
   sr.reveal('.experience', { viewFactor: 0.2 });
-  sr.reveal('.featured-projects', { viewFactor: 0.1 });
-  sr.reveal('.other-projects', { viewFactor: 0.05 });
 });

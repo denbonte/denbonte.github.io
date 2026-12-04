@@ -1,0 +1,26 @@
+<section class="section publications" id="publications" aria-labelledby="publications-title">
+  <h2 class="section__title" id="publications-title">{% if site.data.publications.size > 0 %}Selected publications{% else %}Publications{% endif %}</h2>
+  <div class="section__content">
+    {% if site.data.publications.size > 0 %}
+    {% for paper in site.data.publications %}
+    <article class="publication">
+      <h3 class="publication__title">{{ paper.title | escape }}</h3>
+      <p class="publication__authors">{{ paper.authors | escape }}</p>
+      {% if paper.author_note %}<p class="publication__author-note">{{ paper.author_note | escape }}</p>{% endif %}
+      <p class="publication__venue">{{ paper.venue | escape }} · {{ paper.year }}{% if paper.status == 'Preprint' %} · Preprint{% endif %}</p>
+      <ul class="publication__links" aria-label="Links for {{ paper.title | escape }}">
+        {% for link in paper.links %}
+        <li><a class="underline-link" href="{{ link.url | escape }}">[{{ link.label | escape }}]</a></li>
+        {% endfor %}
+        {% for link in paper.press %}
+        <li><a class="underline-link" href="{{ link.url | escape }}">[{{ link.label | escape }}]</a></li>
+        {% endfor %}
+      </ul>
+    </article>
+    {% endfor %}
+    <p>More publications on <a class="underline-link" href="https://scholar.google.com/citations?user=UhPeRBYAAAAJ">Google Scholar</a>.</p>
+    {% else %}
+    <p>You can find my publications on <a class="underline-link" href="https://scholar.google.com/citations?user=UhPeRBYAAAAJ">Google Scholar</a>.</p>
+    {% endif %}
+  </div>
+</section>

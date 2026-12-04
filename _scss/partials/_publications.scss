@@ -1,0 +1,35 @@
+.publications {
+  .section__title {
+    margin-top: 0;
+    margin-bottom: 0;
+    font-size: 1rem;
+  }
+}
+
+.publication {
+  margin-bottom: 2.5rem;
+
+  &:last-child { margin-bottom: 0; }
+
+  &__title {
+    margin: 0 0 0.5rem;
+    font-size: 1.125rem;
+    line-height: 1.5;
+  }
+
+  .publication__authors,
+  .publication__author-note,
+  .publication__venue {
+    margin-bottom: 0.5rem;
+  }
+
+  &__venue {
+    font-family: 'Inconsolata', monospace;
+  }
+
+  &__links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+  }
+}

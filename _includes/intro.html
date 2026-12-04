@@ -11,8 +11,13 @@
   <h3 class="intro__contact">
     <span>Get in touch </span>
     <span class="emoji pointer"></span>
-    <span>
-      <a href="mailto:hello@denbonte.me" target="_blank" class="highlight-link">hello@denbonte.me</a>
+    <span class="email-contact">
+      <button type="button" class="highlight-link" data-copy-email
+        data-email-user="{{ site.contact.user | escape }}"
+        data-email-domain="{{ site.contact.domain | escape }}"
+        aria-label="Copy email address" aria-describedby="email-copy-status"
+        title="Copy email address">{{ site.contact.user | escape }} [at] {{ site.contact.domain | escape }}</button>
+      <span id="email-copy-status" class="email-copy-status" role="status" aria-live="polite"></span>
     </span>
   </h3>
 </header>

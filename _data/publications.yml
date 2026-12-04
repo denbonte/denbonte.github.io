@@ -1,0 +1,89 @@
+# Reviewed publications, in display order.
+# Add the journal and preprint versions of the same work to one entry.
+# Add records in the format below (without the leading # comments).
+# Keep indentation as shown; links and press can contain multiple items.
+# Example structure (replace with verified details before adding an entry):
+# - title: Exact paper title
+#   authors: Author list
+#   venue: Journal or preprint server
+#   year: 2026
+#   status: Published # or Preprint
+#   links:
+#     - label: Journal paper
+#       url: https://doi.org/...
+#     - label: Preprint
+#       url: https://...
+#     - label: Code
+#       url: https://github.com/...
+#   press:
+#     - label: NYT article
+#       url: https://www.nytimes.com/...
+# Bibliography: https://pubmed.ncbi.nlm.nih.gov/40345937/
+# Press link verified through https://aim.mgh.harvard.edu/content/faceage-nyt
+- title: "FaceAge, a deep learning system to estimate biological age from face photographs to improve prognostication: a model development and validation study"
+  authors: "Dennis Bontempi*, Osbert Zalay*, et al."
+  author_note: "* Joint first authors."
+  venue: "The Lancet Digital Health"
+  year: 2025
+  status: "Published"
+  links:
+    - label: "Journal paper"
+      url: "https://doi.org/10.1016/j.landig.2025.03.002"
+    - label: "GitHub"
+      url: "https://github.com/AIM-Harvard/FaceAge"
+  press:
+    - label: "NYT article"
+      url: "https://www.nytimes.com/2025/05/08/well/biological-age-faceage.html"
+
+# Bibliography and publication year follow the official project citation:
+# https://github.com/AIM-Harvard/FAHR-Face/blob/main/README.md
+- title: "Foundation artificial intelligence models for health recognition by use of face photographs (FAHR-Face): a model development and validation study"
+  authors: "Fridolin Haugg, Grace Lee, John He, Leonard Nürnberg, Dennis Bontempi, et al."
+  venue: "The Lancet Digital Health"
+  year: 2026
+  status: "Published"
+  links:
+    - label: "Journal paper"
+      url: "https://doi.org/10.1016/j.landig.2026.101056"
+    - label: "GitHub"
+      url: "https://github.com/AIM-Harvard/FAHR-Face"
+  press:
+    - label: "Guardian article"
+      url: "https://www.theguardian.com/technology/2026/oct/19/ai-tool-predict-cancer-survival-patient-selfie"
+
+# Published author order retained; no joint-first-author note was found in
+# the version of record at https://pmc.ncbi.nlm.nih.gov/articles/PMC10957482/.
+- title: "Foundation model for cancer imaging biomarkers"
+  authors: "Suraj Pai, Dennis Bontempi, Ibrahim Hadzic, et al."
+  venue: "Nature Machine Intelligence"
+  year: 2024
+  status: "Published"
+  links:
+    - label: "Journal paper"
+      url: "https://www.nature.com/articles/s42256-024-00807-9"
+    - label: "GitHub"
+      url: "https://github.com/AIM-Harvard/foundation-cancer-image-biomarker"
+
+# Code availability is documented in the journal article.
+- title: "End-to-end reproducible AI pipelines in radiology using the cloud"
+  authors: "Dennis Bontempi, Leonard Nuernberg, Suraj Pai, et al."
+  venue: "Nature Communications"
+  year: 2024
+  status: "Published"
+  links:
+    - label: "Journal paper"
+      url: "https://www.nature.com/articles/s41467-024-51202-2"
+    - label: "GitHub"
+      url: "https://github.com/ImagingDataCommons/idc-radiomics-reproducibility"
+
+# Published metadata: https://pubmed.ncbi.nlm.nih.gov/32272345/
+- title: "CEREBRUM: a fast and fully-volumetric Convolutional Encoder-decodeR for weakly-supervised sEgmentation of BRain strUctures from out-of-the-scanner MRI"
+  authors: "Dennis Bontempi, Sergio Benini, Alberto Signoroni, Michele Svanera, Lars Muckli"
+  venue: "Medical Image Analysis"
+  year: 2020
+  status: "Published"
+  links:
+    - label: "Journal paper"
+      url: "https://www.sciencedirect.com/science/article/pii/S1361841520300542"
+    - label: "GitHub"
+      url: "https://github.com/denbonte/CER3BRUM"
